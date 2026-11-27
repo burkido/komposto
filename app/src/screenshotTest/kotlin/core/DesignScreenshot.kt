@@ -12,7 +12,7 @@ import com.trendyol.design.ui.theme.TrendyolTheme
 @Preview(
     showBackground = true,
     backgroundColor = 0xFFFAFAFA,
-    device = "spec:width=1080px,height=2295px,dpi=420",
+    device = "spec:width=1080px,height=2295px,dpi=420", // specs are same as API 32 Pixel 6 which is the emulator used with Shots library
 )
 annotation class DesignScreenshotPreview
 
